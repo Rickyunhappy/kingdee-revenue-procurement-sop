@@ -1,0 +1,20 @@
+{
+  "base_url": "http://your-kingdee-server.example.internal:8080/k3cloud/",
+  "acct_id": "<填写金蝶账套ID>",
+  "lcid": 2052,
+  "network": {
+    "auto_switch_wifi": false,
+    "primary_ssid": "",
+    "comment": "默认不自动切换 WiFi。仅在企业内网确有需要时填写 primary_ssid 并将 auto_switch_wifi 设为 true。"
+  },
+  "accounts": {
+    "ap_default": {
+      "username": "<采购/通用只读查询账号>",
+      "password": "${KINGDEE_AP_PASSWORD}"
+    },
+    "ar_default": {
+      "username": "<应收/收入专项只读查询账号>",
+      "password": "${KINGDEE_AR_PASSWORD}"
+    }
+  }
+}
